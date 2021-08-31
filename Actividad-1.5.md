@@ -1,6 +1,6 @@
 La Actividad consiste en desarrollar el código de paralelización para resolver de forma numérica ∫ (1/x) dx como limite inferior de integración = 1 y superior = 2. Se debe de considerar 1×10^8 puntos en el intervalo de integración. 
 
-Librerias:
+## Librerias:
 
 `#include<stdio.h>`
 
@@ -19,7 +19,7 @@ Variables del codigo:
 `paso= (2.0-1.0)/num_pasos;`
 
 
-Threats:
+## Threats:
 
 Se definio el número de 600 threats ya que ese es el número optimo para una computadora con Windows 10, 16GB de RAM, 4 nucleos y procesador Intel core i7 septima generació.
 
@@ -34,9 +34,9 @@ Evidencia de número optimo de Threads.
 
 ![](https://github.com/Adrianalb/Actividad-1.5-Integracion/blob/main/ejecuci%C3%B3n.JPG)
 
-Tomó #0.2050 segundos# en obtener el resultado
+Tomó **0.2050 segundos** en obtener el resultado
 
-El resultado fue de #0.693147 
+El resultado fue de **0.693147 **
 
 Comparando con la resolución de la integral de manera analitica, se obtuvo el sigueinte resultado:
 
