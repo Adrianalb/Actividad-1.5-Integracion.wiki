@@ -26,3 +26,8 @@ Se definio el número de 600 threats ya que ese es el número optimo para una co
 
 `#define NUM_THREADS 600`
 
+![](https://github.com/Adrianalb/Actividad-1.4-threads/blob/main/grafica.JPG)
+
+Evidencia de número optimo de Threads. 
+
+
