@@ -3,14 +3,21 @@ La Actividad consiste en desarrollar el código de paralelización para resolver
 Librerias:
 
 `#include<stdio.h>`
+
 `#include "omp.h"`
 
 Variables del codigo:
+
 `static long num_pasos=100000000;`
+
 `double paso;`
+
 `int i, nthreads; `
+
 `double res, sum[NUM_THREADS];`
+
 `paso= (2.0-1.0)/num_pasos;`
+
 
 Threats:
 
