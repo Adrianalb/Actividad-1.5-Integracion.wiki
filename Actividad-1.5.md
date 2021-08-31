@@ -30,4 +30,15 @@ Se definio el número de 600 threats ya que ese es el número optimo para una co
 
 Evidencia de número optimo de Threads. 
 
+## Ejecutando el código
+
+![](https://github.com/Adrianalb/Actividad-1.5-Integracion/blob/main/ejecuci%C3%B3n.JPG)
+
+Tomó #0.2050 segundos# en obtener el resultado
+
+El resultado fue de #0.693147 
+
+Comparando con la resolución de la integral de manera analitica, se obtuvo el sigueinte resultado:
+
+![](https://github.com/Adrianalb/Actividad-1.5-Integracion/blob/main/integral.JPG)
 
