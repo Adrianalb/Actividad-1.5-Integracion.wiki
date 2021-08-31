@@ -25,7 +25,7 @@ La Actividad consiste en desarrollar el código de paralelización para resolver
 
 ## Threats:
 
-Se definio el número de 600 threats ya que ese es el número optimo para una computadora con Windows 10, 16GB de RAM, 4 nucleos y procesador Intel core i7 septima generació.
+Se definio el número de 600 threats ya que ese es el número optimo para una computadora con Windows 10, 16GB de RAM, 4 nucleos y procesador Intel core i7 septima generación.
 
 
 `#define NUM_THREADS 600`
