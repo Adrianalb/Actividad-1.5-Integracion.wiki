@@ -1,3 +1,5 @@
+## Actividad 1.5
+
 La Actividad consiste en desarrollar el código de paralelización para resolver de forma numérica ∫ (1/x) dx como limite inferior de integración = 1 y superior = 2. Se debe de considerar 1×10^8 puntos en el intervalo de integración. 
 
 ## Librerias:
